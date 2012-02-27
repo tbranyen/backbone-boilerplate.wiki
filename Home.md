@@ -16,3 +16,7 @@ efficient code that will not bottleneck your users.
 * [[Installation]]
 * [[Configuration]]
 * [[Hello World]]
+
+## Plugins
+
+## Grunt tasks
