@@ -8,24 +8,27 @@ Organize your application in a logical filesystem, develop your
 Models/Collections/Views/Routers inside modules, and build knowing you have
 efficient code that will not bottleneck your users.
 
-## Getting Started
+## How to start
 
-* [[Introduction]]
-* [[Backbone fundamentals]]
 * [[Overview]]
-  + [[H5BP]]
-  + [[Grunt]]
+* [[Installation]]
+* [[Running the tutorial]]
+
+## Getting organized
+
+* [[Concept of a module]]
+* [[AMD with RequireJS]]
+
+## Configuration
+
+* [[Templating options]]
   + [[Modules]]
   + [[Filesystem structure]]
   + [[Sub routing]]
   + [[Templating]]
-* [[Installation]]
-* [[Configuration]]
-* [[Hello World]]
 
 ## Advanced Concepts
 
-* [[AMD with RequireJS]]
 * [[Testing]]
   + [[QUnit]]
   + [[Jasmine]]
