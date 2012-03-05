@@ -9,7 +9,7 @@ By default, the Backbone Boilerplate comes with the following included:
 * [Module Pattern](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules) - So we can keep our code organized and decoupled
 * Filesystem Structure - 
 * Sub Routers - 
-* [Templating](http://underscorejs.org/#template)
+* Templating
 * HTML5 History API - Out of the box, we route all *relative* URLs through your backbone application
 
 ## HTML5 Boilerplate
