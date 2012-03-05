@@ -4,15 +4,25 @@ This helps you organize your application in a logical filesystem and develop Mod
 
 By default, the Backbone Boilerplate comes with the following included:
 
-* [HTML5 Boilerplate](https://github.com/h5bp/html5-boilerplate) - The best starting point for any front-end developer
+* [HTML5 Boilerplate](https://github.com/h5bp/html5-boilerplate) - The best starting point for any front-end project
 * [grunt.js](https://github.com/cowboy/grunt) - A command line build tool for JavaScript projects
 * [Module Pattern](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules) - So we can keep our code organized and decoupled
 * Filesystem Structure - 
-* Sub Routers - 
-* Templating
+* Sub Routers - Hooray for RESTful URLS
+* Templating - 
 * HTML5 History API - Out of the box, we route all *relative* URLs through your backbone application
 
+---
+
 ## HTML5 Boilerplate
+
+[The HTML5 Boilerplate](https://github.com/h5bp/html5-boilerplate) is the best starting point for any front-end project. It comes baked in with a ton of features, including:
+
+* It's HTML5 ready - you can use the new elements with confidence
+* It's cross-browser compatible (all the way down through IE 6)
+* It uses [Normalize.css](https://github.com/necolas/normalize.css) to make browsers render HTML elements consistently
+* IE-specific classes for easier cross-browser control
+* and much, much [more](https://github.com/h5bp/html5-boilerplate#readme)
 
 ## grunt.js
 
