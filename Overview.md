@@ -8,7 +8,7 @@ By default, the Backbone Boilerplate comes with the following goodies included:
 * [Grunt](https://github.com/cowboy/grunt) - A command line build tool for JavaScript projects
 * [Module Pattern](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules) - So we can keep our code organized and decoupled
 * Filesystem Structure - 
-* Sub Routers - Hooray for RESTful URLS
+* Sub Routers - Hooray for sane & pretty URLS
 * Templating - 
 * HTML5 History API - Out of the box, we route all *relative* URLs through your backbone application
 
@@ -40,8 +40,46 @@ By default, the Backbone Boilerplate comes with the following goodies included:
 
 ## Filesystem Structure
 
+While the built-in structure is very basic, it offers several advantages (such as isolation of concerns). We favor this approach because it keeps things in your codebase loosely coupled.
+
+The structure is also fairly straightforward: application code and templates are placed inside the `app/` directory. The `main.js` file serves as the entry point into the application, initializes the routers, and defines the namespace.
+
+All static assets are placed in the `assets/` directory. This is where the HTML5 Boilerplate files are included. All JS libraries go inside the `assets/js/libs/` directory, and any plugins you may be using go in `assets/js/plugins/`.
+
+**Default Structure:**
+
+    .
+    ├── app
+        ├── main.js
+        ├── config.js
+        ├── namespace.js
+        ├── modules/
+        └── templates/
+           └── example.html
+    ├── assets/
+        ├── css/
+        ├── img/
+        └── js/
+           ├── libs/
+               ├── almond.js
+               ├── backbone.js
+               ├── jquery.js
+               ├── require.js
+               └── underscore.js
+           └── plugins/
+               └── use.js
+    ├── build/
+    ├── favicon.ico
+    ├── index.html
+    └── test/
+
+
 ## Sub Routers
 
 ## Templating
 
 ## HTML5 History API
+
+Like mentioned previously, Backbone Boilerplate enables `pushState` out of the box. It also attaches a click handler (by way of a script in `app/main.js`) that will automatically route all of your *relative* URLS that are also defined in your `app.Router`, through your backbone application.
+
+Any `absolute` URLS (like `http://google.com`) will be routed normally.
