@@ -1,4 +1,4 @@
-Installing the Backbone Boilerplate is super easy. If you'd prefer to **not use git**, simply download the [TAR]() or [ZIP]().
+Installing the Backbone Boilerplate is super easy. If you'd prefer to **not use git**, simply download the [TAR](https://github.com/tbranyen/backbone-boilerplate/tarball/master) or [ZIP](https://github.com/tbranyen/backbone-boilerplate/zipball/master).
 
 Otherwise, you can simply run:
 
