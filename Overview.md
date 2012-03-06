@@ -88,6 +88,35 @@ All static assets are placed in the `assets/` directory. This is where the HTML5
 
 ## Sub Routers
 
+Sub routers allow you to utilize routes within other modules. For example, if we have an `app.js` file that defines a router:
+
+    app.Router = Backbone.Router.extend({
+      initialize: function() {
+        this.gallery = new Gallery.Router("gallery/")
+      }
+    })
+
+    new app.Router()
+
+And we also have a `gallery.js` file that, among other things, returns a module with a Router, like so:
+
+    (function(Gallery) {
+
+      var Helper = app.module("helper");
+
+      Gallery.Router = Helper.SubRoute.extend({
+        routes: {
+        "": "list",
+        "add": "add",
+        "filter": "filter"
+      }
+    });
+
+    })(app.module("gallery"));
+
+
+We could now utilize routes like `/gallery/add` or `/gallery/filter`. To see this in action, check out [Tim Branyen's Gist](https://gist.github.com/1235317) on it.
+
 ## Templating
 
 ## HTML5 History API
