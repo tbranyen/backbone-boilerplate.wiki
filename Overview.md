@@ -7,7 +7,7 @@ By default, the Backbone Boilerplate comes with the following goodies included:
 * [HTML5 Boilerplate](https://github.com/h5bp/html5-boilerplate) - The best starting point for any front-end project
 * [Grunt](https://github.com/cowboy/grunt) - A command line build tool for JavaScript projects
 * [Module Pattern](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules) - So we can keep our code organized and decoupled
-* Filesystem Structure - 
+* Filesystem Structure - A bit of guidance on how to start
 * Sub Routers - Hooray for sane & pretty URLS
 * Templating - 
 * HTML5 History API - Out of the box, we route all *relative* URLs through your backbone application
@@ -37,6 +37,18 @@ By default, the Backbone Boilerplate comes with the following goodies included:
 * and much [more](https://github.com/cowboy/grunt#readme)
 
 ## Module Pattern
+
+We are pushing for using the Module Pattern in your Backbone applications, so we can keep all of the parts of our application separate. We have an existing module for you in `app/modules/example.js`. The actual module definition function is located in `app/main.js`. You can create and reference modules with the same function call used there: `namespace.module("<module_name>")`.
+
+Typically, a module contains a *single* Model/Collection/Router, along with many Views. So, the return object of a module is empty, except for a Views property that can be used to attach many Views to, like so:
+
+    MyModule.Views.Main = Backbone.View.extend({ /* ... */ });
+    MyModule.Views.Detailed = Backbone.View.extend({ /* ... */ });
+
+Attaching Models/Collections/Routers happen on the same level of the module, like so:
+
+    MyModule.Model = Backbone.Model.extend({ /* ... */ });
+    MyModule.Router = Backbone.Router.extend({ /* ... */ });
 
 ## Filesystem Structure
 
