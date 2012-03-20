@@ -22,10 +22,7 @@ efficient code that will not bottleneck your users.
 ## Configuration
 
 * [[Templating options]]
-  + [[Modules]]
-  + [[Filesystem structure]]
-  + [[Sub routing]]
-  + [[Templating]]
+  + [[Handlebars]]
 
 ## Advanced Concepts
 
