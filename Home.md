@@ -22,7 +22,6 @@ efficient code that will not bottleneck your users.
 ## Configuration
 
 * [[Templating options]]
-  + [[Handlebars]]
 
 ## Advanced Concepts
 
