@@ -26,8 +26,6 @@ efficient code that will not bottleneck your users.
 ## Advanced Concepts
 
 * [[Testing]]
-  + [[QUnit]]
-  + [[Jasmine]]
 * [[Build tool]]
   + [[Overview]]
   + [[Typical workflow]]
