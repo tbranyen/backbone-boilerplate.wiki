@@ -16,7 +16,7 @@ scroll down to the Build section to see how to configure and use it.
 
 There are several methods you can use to install the Backbone Boilerplate.  
 
-## Downloading an archive
+### Downloading an archive
 
 The master branch (latest copy) is available from GitHub as a compressed
 archive in either ZIP or TAR format.  Windows users may find the ZIP archive
@@ -26,7 +26,7 @@ with.
 * **[Download ZIP](https://github.com/tbranyen/backbone-boilerplate/zipball/master)**
 * **[Download TAR](https://github.com/tbranyen/backbone-boilerplate/tarball/master)**
 
-## Using Git
+### Using Git
 
 This will download the latest boilerplate into your application directory
 and clean out all the unnecessary git remnants.
@@ -39,6 +39,6 @@ rm -rf .git*
 
 If you would like to use the bundled build tool, you will need to install
 
-## Scaffolding tool
+### Scaffolding tool
 
 To be completed...
