@@ -1,3 +1,5 @@
+Before you can start using the Backbone Boilerplate you need to install it! :D
+
 ## Installing the dependencies
 
 The Backbone Boilerplate itself has no formal dependencies, but if you wish to
@@ -36,8 +38,6 @@ cd myproject
 git clone https://github.com/tbranyen/backbone-boilerplate.git .
 rm -rf .git*
 ```
-
-If you would like to use the bundled build tool, you will need to install
 
 ### Scaffolding tool
 
