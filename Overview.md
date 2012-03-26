@@ -43,6 +43,28 @@ HTML5 Boilerplate files are included. All JS libraries go inside the
 
 **Default structure:**
 
+``` bash
+.
+├── app
+│   ├── config.js
+│   ├── main.js
+│   ├── modules
+│   ├── namespace.js
+│   └── templates
+├── assets
+│   ├── css
+│   ├── img
+│   └── js
+│       ├── libs
+│       └── plugins
+├── build
+├── favicon.ico
+├── index.html
+└── test
+    ├── jasmine
+    └── qunit
+```
+
 ## HTML5 History API
 
 Like mentioned previously, Backbone Boilerplate enables `pushState` out of the
