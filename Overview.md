@@ -43,7 +43,7 @@ HTML5 Boilerplate files are included. All JS libraries go inside the
 
 **Default structure:**
 
-``` bash
+```
 .
 ├── app
 │   ├── config.js
