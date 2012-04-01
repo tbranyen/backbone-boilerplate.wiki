@@ -13,18 +13,31 @@ By default, the Backbone Boilerplate comes with the following goodies included:
 
 * [HTML5 Boilerplate](https://github.com/h5bp/html5-boilerplate) - The best starting point for any front-end project
 * [Grunt](https://github.com/cowboy/grunt) - A command line build tool for JavaScript projects
-* [Modular structure](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules) - So we can keep our code organized and decoupled
+* [Modules](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules) - So we can keep our code organized and decoupled
 * Filesystem Structure - A bit of guidance on how to start
-* Templating - 
 * HTML5 History API - Out of the box, we route all *relative* URLs through your backbone application
 
-## Modular structure
+## Modules
 
-We are pushing for using modules in your Backbone applications, so
-we can keep all of the parts of our application separate. We have an existing
-module for you in `app/modules/example.js`. The actual module definition
-function is located in `app/main.js`. You can create and reference modules with
-the same function call used there: `namespace.module("<module_name>")`.
+Modules are defined using the AMD specification. This helps keep parts of the
+application separate. There is an example module for reference in
+`app/modules/example.js`. To make it easier to create a reusable module object
+the function `namespace.module` exists and will create a new reusable object.
+
+By default the object this function creates will look like this:
+
+`{ Views: {} }`
+
+You can pass additional properties to the `module` function if would you like
+other defaults.
+
+``` javascript
+var Module = namespace.module({ Models: {}, Collections: {} });
+```
+
+Would produce the following object:
+
+`{ Models: {}, Collections: {}, Views: {} }`
 
 ## Filesystem structure
 
