@@ -1,4 +1,4 @@
-In order to run the tutorial, first make sure you have Backbone Boilerplate [installed](https://github.com/tbranyen/backbone-boilerplate/wiki/Installation).
+In order to run the tutorial, first make sure you have Backbone Boilerplate [[installed|Installation]].
 
 Next, all you have to do is simply `cd` into the project directory and run `node build server`.
 
