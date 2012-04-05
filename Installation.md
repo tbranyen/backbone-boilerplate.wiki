@@ -11,8 +11,9 @@ the `grunt.js` file in the project root.
 
 ### Node.js
 
-Navigate to: http://nodejs.org/ and click Download.  Once you've downloaded
-scroll down to the Build section to see how to configure and use it.
+Navigate to: [http://nodejs.org/](http://nodejs.org/) and click Download.  Once 
+you've downloaded scroll down to the Build section to see how to configure and
+use it.
 
 ## Installing the Backbone Boilerplate
 
