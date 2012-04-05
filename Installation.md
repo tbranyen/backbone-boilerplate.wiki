@@ -7,7 +7,7 @@ use the included build tool, you will need to install Node.js for your
 platform.  Don't worry it's super easy now! 
 
 If you would prefer to not use the included build tool, you can simply delete
-the build folder.
+the `grunt.js` file in the project root.
 
 ### Node.js
 
@@ -16,7 +16,23 @@ scroll down to the Build section to see how to configure and use it.
 
 ## Installing the Backbone Boilerplate
 
-There are several methods you can use to install the Backbone Boilerplate.  
+There are several methods you can use to install the Backbone Boilerplate.
+
+### Using the scaffolding tool (Preferred method)
+
+In order to use the build process, you will need to install the
+[grunt-bbb](https://github.com/backbone-boilerplate/grunt-bbb) plugin.  This
+will give you access to a `bbb` command that can be run inside your terminal.
+
+To initialize a new project, simply run:
+
+``` bash
+cd myproject
+bbb init
+```
+
+Once you finish providing the name of your namespace, it will build out the
+entire boilerplate into your directory.
 
 ### Downloading an archive
 
@@ -25,8 +41,8 @@ archive in either ZIP or TAR format.  Windows users may find the ZIP archive
 easier to work with and GNU/Linux users may find the TAR format easier to work
 with.
 
-* **[Download ZIP](https://github.com/tbranyen/backbone-boilerplate/zipball/master)**
-* **[Download TAR](https://github.com/tbranyen/backbone-boilerplate/tarball/master)**
+* **[Download ZIP](https://github.com/backbone-boilerplate/backbone-boilerplate/zipball/master)**
+* **[Download TAR](https://github.com/backbone-boilerplate/backbone-boilerplate/tarball/master)**
 
 ### Using Git
 
@@ -35,10 +51,6 @@ and clean out all the unnecessary git remnants.
 
 ``` bash
 cd myproject
-git clone https://github.com/tbranyen/backbone-boilerplate.git .
+git clone https://github.com/backbone-boilerplate/backbone-boilerplate.git .
 rm -rf .git*
 ```
-
-### Scaffolding tool
-
-To be completed...
