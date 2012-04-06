@@ -1,1 +1,1 @@
-<ul><li>Handlebars.js</li></ul>
+<ul><li><a href="https://github.com/backbone-boilerplate/backbone-boilerplate/wiki/Handlebars">Handlebars</a></li></ul>
