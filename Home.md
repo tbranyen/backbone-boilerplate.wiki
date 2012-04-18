@@ -49,3 +49,4 @@ A section on how to install and configure various grunt tasks.
 * [[License]]
 * [[How to Contribute]]
 * [[FAQ]]
+* [[Relative path setup notes]]
