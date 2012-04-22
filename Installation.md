@@ -25,15 +25,15 @@ In order to use the build process, you will need to install the
 [grunt-bbb](https://github.com/backbone-boilerplate/grunt-bbb) plugin.  This
 will give you access to a `bbb` command that can be run inside your terminal.
 
-To initialize a new project, simply run:
+To initialize a new project, simply run (make sure you're in an empty
+directory):
 
 ``` bash
 cd myproject
 bbb init
 ```
 
-Once you finish providing the name of your namespace, it will build out the
-entire boilerplate into your directory.
+It will build out the entire boilerplate into your directory.
 
 ### Downloading an archive
 
