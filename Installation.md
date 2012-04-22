@@ -42,8 +42,8 @@ archive in either ZIP or TAR format.  Windows users may find the ZIP archive
 easier to work with and GNU/Linux users may find the TAR format easier to work
 with.
 
-* **[Download ZIP](https://github.com/backbone-boilerplate/backbone-boilerplate/zipball/master)**
-* **[Download TAR](https://github.com/backbone-boilerplate/backbone-boilerplate/tarball/master)**
+* **[Download ZIP](https://github.com/tbranyen/backbone-boilerplate/zipball/master)**
+* **[Download TAR](https://github.com/tbranyen/backbone-boilerplate/tarball/master)**
 
 ### Using Git
 
@@ -52,6 +52,6 @@ and clean out all the unnecessary git remnants.
 
 ``` bash
 cd myproject
-git clone https://github.com/backbone-boilerplate/backbone-boilerplate.git .
+git clone https://github.com/tbranyen/backbone-boilerplate.git .
 rm -rf .git*
 ```

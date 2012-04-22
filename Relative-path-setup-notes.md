@@ -1,4 +1,4 @@
-This is taken from an [Issue](https://github.com/backbone-boilerplate/backbone-boilerplate/issues/36) that was filed, but I want to make it more obvious here in the Wiki:
+This is taken from an [Issue](https://github.com/tbranyen/backbone-boilerplate/issues/36) that was filed, but I want to make it more obvious here in the Wiki:
 
 ## Relative Path Modifications
 
