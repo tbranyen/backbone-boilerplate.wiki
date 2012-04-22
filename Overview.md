@@ -57,25 +57,6 @@ HTML5 Boilerplate files are included. All JS libraries go inside the
 **Default structure:**
 
 ```
-.
-├── app
-│   ├── config.js
-│   ├── main.js
-│   ├── modules
-│   ├── namespace.js
-│   └── templates
-├── assets
-│   ├── css
-│   ├── img
-│   └── js
-│       ├── libs
-│       └── plugins
-├── build
-├── favicon.ico
-├── index.html
-└── test
-    ├── jasmine
-    └── qunit
 ```
 
 ## HTML5 History API
