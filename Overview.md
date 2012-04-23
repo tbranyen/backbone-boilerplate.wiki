@@ -56,7 +56,7 @@ HTML5 Boilerplate files are included. All JS libraries go inside the
 
 **Default structure:**
 
-```
+```unicode
 .
 ├── app
 │   ├── config.js
