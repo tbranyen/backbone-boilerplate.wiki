@@ -3,13 +3,19 @@ Getting Backbone Boilerplate to work with the Apache2 web server is very easy.  
 The `.htaccess` file should live in the root of your project and look something like this:
 
 ``` apache
-Options +FollowSymlinks
+# Remove the trailing slash from routes
+DirectorySlash Off
+
+# Enable the RewriteEngine
 RewriteEngine on
 
-# These conditions ensure that the file does not exist, the directory does not
-# exist, and that the current request URI is not the index.
+# Map resources to development
+RewriteRule ^app/(.*)$ app/$1 [NC,L]
+RewriteRule ^assets/(.*)$ assets/$1 [NC,L]
+
+# These conditions ensure that the file does not exist and that the current
+# request URI is not the index.
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_URI} !index
 
 # Redirect remaining requests to the index.html file
@@ -19,7 +25,10 @@ RewriteRule (.*) index.html [NC,L]
 A release configuration file that includes proper mappings looks like:
 
 ``` apache
-Options +FollowSymlinks
+# Remove the trailing slash from routes
+DirectorySlash Off
+
+# Enable the RewriteEngine
 RewriteEngine on
 
 # Map resources to release distribution
@@ -27,10 +36,9 @@ RewriteRule ^app/(.*)$ dist/release/$1 [NC,L]
 RewriteRule ^assets/js/libs/(.*)$ dist/release/$1 [NC,L]
 RewriteRule ^assets/css/(.*)$ dist/release/$1 [NC,L]
 
-# These conditions ensure that the file does not exist, the directory does not
-# exist, and that the current request URI is not the index.
+# These conditions ensure that the file does not exist and that the current
+# request URI is not the index.
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_URI} !index
 
 # Redirect remaining requests to the index.html file
