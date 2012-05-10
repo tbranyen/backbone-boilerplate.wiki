@@ -45,10 +45,6 @@ efficient code that will not bottleneck your users.
 
 A second of how to install, configure, and use various forms of plugins.
 
-## Grunt tasks
-
-A section on how to install and configure various grunt tasks.
-
 ## Miscellaneous
 
 * [[License]]
