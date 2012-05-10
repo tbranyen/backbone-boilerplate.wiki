@@ -1,4 +1,4 @@
-Getting Backbone Boilerplate to work with the Apache2 web server is not complicated at all.  Once you have configured your main apache configuration to point to your web application, you will need to include an `.htaccess` file.  This files contains the necessary redirection for using the HTML5 History API (pushState) and the release distribution assets.
+Getting Backbone Boilerplate to work with the Apache2 web server is very easy.  Once you have configured your main Apache configuration (eg `/etc/apache2/httpd.conf`) to point to your web application, you will need to include an `.htaccess` file.  This file contains the necessary redirection for using the HTML5 History API (pushState) and the release distribution assets.
 
 The `.htaccess` file should live in the root of your project and look something like this:
 
@@ -20,3 +20,5 @@ RewriteCond %{REQUEST_URI} !index
 # Redirect remaining requests to the index.html file
 RewriteRule (.*) index.html [NC,L]
 ```
+
+Once this has been created you can use `bbb release` to build your application and deploy.  A good development flow may be to develop using the `bbb server` command (which uses raw resources) and to commit your `.htaccess` file with the project for deployment.
