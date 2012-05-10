@@ -35,7 +35,7 @@ efficient code that will not bottleneck your users.
     - [[MinCSS]]
     - [[RequireJS]]
     - [[Server]]
-* [[Deployment]]
+* [[Popular HTTP server configuration]]
   + [[Node.js]]
   + [[Apache]]
   + [[IIS]]
