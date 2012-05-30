@@ -1,4 +1,4 @@
-from the commmand line type:
+From the commmand line type:
 `bbb server`
 
 This should write a message
