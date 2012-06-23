@@ -1,11 +1,16 @@
-From the commmand line type:
-`bbb server`
+To run the tutorial, you will need to grab the `grunt-bbb` Node.js module.  By following the instructions in the [README](https://github.com/backbone-boilerplate/grunt-bbb/blob/master/readme.md).
 
-This should write a message
-`Running "server" task
-Listening on http://127.0.0.1:8000
-`
+From the commmand line execute the following commands in a new folder:
 
-At that point, open [http://127.0.0.1/8000](http://127.0.0.1/8000)
+``` bash
+# Initialize a new Backbone Boilerplate project.
+bbb init
 
-...Under construction...
+# Initialize the tutorial.
+bbb init:tutorial
+
+# Run the server.
+bbb server
+```
+
+This will run the tutorial, simply open the link that appears in your Terminal to view it.
