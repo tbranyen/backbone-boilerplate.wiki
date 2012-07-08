@@ -14,7 +14,7 @@ efficient code that will not bottleneck your users.
 * [[Installation]]
 * [[Running the tutorial]]
 
-## How to organize
+## How to structure
 
 * [[Concept of a module]]
 * [[AMD with RequireJS]]
