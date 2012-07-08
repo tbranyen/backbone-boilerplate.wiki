@@ -42,44 +42,25 @@ View management:
 
 * [H5BP](http://html5boilerplate.com) - (Sane web application default styles)
 
-## Modules
-
-Modules are defined using the AMD specification. This helps keep parts of the
-application separate. There is an example module for reference in
-`app/modules/example.js`. To make it easier to create a reusable module object
-the function `namespace.module` exists and will create a new reusable object.
-
-By default the object this function creates will look like this:
-
-`{ Views: {} }`
-
-You can pass additional properties to the `module` function if would you like
-other defaults.
-
-``` javascript
-var Module = namespace.module({ Models: {}, Collections: {} });
-```
-
-Would produce the following object:
-
-`{ Models: {}, Collections: {}, Views: {} }`
-
 ## Filesystem structure
 
-While the built-in structure is very basic, it offers several advantages (such
-as isolation of concerns). We favor this approach because it keeps things in
-your codebase loosely coupled.
-
-The structure is also fairly straightforward: application code and templates
+The structure is fairly straightforward.  Application code and templates
 are placed inside the `app/` directory. The `main.js` file serves as the entry
-point into the application, initializes the routers, and defines the namespace.
+point into the application.  It sets up the application and initializes the
+`Router`.  Load all application-wide logic inside the `app.js` file, this is
+loaded before any other part of the application (including main.js).
 
-All static assets are placed in the `assets/` directory. This is where the
-HTML5 Boilerplate files are included. All JS libraries go inside the
-`assets/js/libs/` directory, and any plugins you may be using go in
-`assets/js/plugins/`.
+All static assets are placed in the `assets/` directory.  Third-party
+JavaScript and CSS, images, and vendor files go here.
 
-**Default structure:**
+The `test/` directory contains two different testing harnesses, Jasmine and
+QUnit.  These are both fully wired up to work immediately with your
+application.  You can run either from the browser, by opening the respective
+`index.html` file contained within.
+
+`index.html` is your single point of entry to the application and since HTML5
+pushState is enabled all `404` requests will automatically forward to this page
+to enable client side routing.
 
 ``` unicode
 .
