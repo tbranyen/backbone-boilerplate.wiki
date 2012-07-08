@@ -16,8 +16,9 @@ efficient code that will not bottleneck your users.
 
 ## Configuration
 
-* [[Overview]]
-* [[Templating options]]
+* [[Overview|Configuration overview]]
+* [[Modules (RequireJS)]]
+* [[Build (Grunt)]]
 
 ## How to structure
 
