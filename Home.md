@@ -8,13 +8,13 @@ Organize your application in a logical filesystem, develop your
 Models/Collections/Views/Routers inside modules, and build knowing you have
 efficient code that will not bottleneck your users.
 
-## How to start
+## Getting started
 
 * [[Overview]]
 * [[Installation]]
 * [[Running the tutorial]]
 
-## Getting organized
+## How to organize
 
 * [[Concept of a module]]
 * [[AMD with RequireJS]]
