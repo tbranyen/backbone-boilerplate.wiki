@@ -10,18 +10,19 @@ efficient code that will not bottleneck your users.
 
 ## Getting started
 
-* [[Overview]]
+* [[Getting started overview|Overview]]
 * [[Installation]]
-* [[Running the tutorial]]
+* [[Running examples]]
+
+## Configuration
+
+* [[Overview]]
+* [[Templating options]]
 
 ## How to structure
 
 * [[Concept of a module]]
 * [[AMD with RequireJS]]
-
-## Configuration
-
-* [[Templating options]]
 
 ## Advanced Concepts
 
