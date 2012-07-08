@@ -10,7 +10,7 @@ efficient code that will not bottleneck your users.
 
 ## Getting started
 
-* [[Getting started overview|Overview]]
+* [[Overview|Getting started overview]]
 * [[Installation]]
 * [[Running examples]]
 
