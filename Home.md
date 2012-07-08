@@ -1,4 +1,6 @@
-# Backbone Boilerplate Documentation
+![Boilerplate](https://github.com/tbranyen/backbone-boilerplate/raw/assets/header.png)
+
+# Documentation
 
 This boilerplate is the product of much research and frustration. Existing
 boilerplates freely modify Backbone core, lack a build process, and are very
@@ -22,34 +24,41 @@ efficient code that will not bottleneck your users.
 
 ## How to structure
 
+* [[Overview|How to structure overview]]
 * [[Concept of a module]]
 * [[AMD with RequireJS]]
 
-## Advanced Concepts
+## View management
 
-* [[Testing]]
-* [[Build tool]]
-  + [[Overview]]
-  + [[Typical workflow]]
-  + [[Custom Boilerplate tasks]]
-    - [[Clean]]
-    - [[JST]]
-    - [[MinCSS]]
-    - [[RequireJS]]
-    - [[Server]]
-* [[Popular HTTP server configuration]]
-  + [[Node.js]]
-  + [[Apache]]
-  + [[IIS]]
-  + [[nginx]]
+* [[Overview|View management overview]]
+* [[Working with templates]]
+* [[Using Layouts]]
+* [[Composite Views]]
 
-## Plugins
+## Build process
 
-A second of how to install, configure, and use various forms of plugins.
+* [[Overview|Build process overview]]
+* [[Workflow]]
+* [[Tasks]]
+
+## Deployment options
+
+* [[Overview|Deployment options overview]]
+* [[Node.js (Express)]]
+* [[Apache]]
+* [[nginx]]
+* [[lighttpd]]
+* [[IIS]]
+
+## Testing
+
+* [[Overview|Testing overview]]
+* [[Jasmine]]
+* [[QUnit]]
 
 ## Miscellaneous
 
 * [[License]]
-* [[How to Contribute]]
+* [[How to contribute]]
 * [[FAQ]]
 * [[Relative path setup notes]]

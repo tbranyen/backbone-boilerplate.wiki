@@ -1,21 +1,46 @@
-This is the product of much research and frustration. While existing
-boilerplates for [Backbone](http://backbonejs.org/) exist, they will often
-modify the Backbone core, don't have an integrated build system, or impose too
-much on your application's structure. This boilerplate attempts to improve that
-(while still coming with awesome defaults).
+The Backbone Boilerplate has been designed and implemented for small to medium
+sized projects.  It started as a boilerplate and has since evolved into a
+robust development environment.  **Be that as it may, this is not an enterprise
+framework.** Essentially if your application starts to exceed 1MB in source
+(after optimizations), you will likely need to extend the defaults to
+accomdate.
 
-This helps you organize your application in a logical filesystem and develop
-Models, Collections, Views, and Routers inside modules. Build your application
-knowing you have efficient, compact code. Backbone Boilerplate extends on the
-versatile Backbone core and helps developers manage their application. 
+This is the product of significant research and frustration.  Developers who
+have tried to configure RequireJS will appreciate the elegance of the
+integration.  While other boilerplates for Backbone.js exist, they may:
 
-By default, the Backbone Boilerplate comes with the following goodies included:
+* Modify library source code.
+* Not have a build system.
+* Not have example applications written utilizing it.
+* Impose far too much on your structure.
 
-* [HTML5 Boilerplate](https://github.com/h5bp/html5-boilerplate) - The best starting point for any front-end project
-* [Grunt](https://github.com/cowboy/grunt) - A command line build tool for JavaScript projects
-* [Modules](http://weblog.bocoup.com/organizing-your-backbone-js-application-with-modules) - So we can keep our code organized and decoupled
-* Filesystem Structure - A bit of guidance on how to start
-* HTML5 History API - Out of the box, we route all *relative* URLs through your backbone application
+## Whats included?
+
+This project is build upon the hard work provided by the open source community.
+Design decisions change frequently as this is a rapidly evolving field, this
+means bundled libraries are subject to change.
+
+### JavaScript
+
+Web application development:
+
+* [jQuery 1.7.2](http://jquery.com) - (DOM manip, AJAX, etc)
+* [Lo-Dash 0.3.1](http://lodash.com) - (Functional utilities)
+* [Backbone.js](http://backbonejs.org) - (Application structure)
+
+Module management:
+
+* [RequireJS](http://requirejs.org) - (Development module loader)
+* [Almond](https://github.com/jrburke/almond) - (Production module loader)
+
+View management:
+
+* [LayoutManager](https://github.com/tbranyen/backbone.layoutmanager) -
+  (Composite view manager)
+
+### CSS
+
+* [H5BP](http://html5boilerplate.com) - (Sane web application default styles)
 
 ## Modules
 
@@ -56,22 +81,28 @@ HTML5 Boilerplate files are included. All JS libraries go inside the
 
 **Default structure:**
 
-```unicode
+``` unicode
 .
 ├── app
-│   ├── config.js
-│   ├── main.js
-│   ├── modules
-│   ├── namespace.js
-│   └── templates
+│   ├── app.js
+│   ├── config.js
+│   ├── main.js
+│   └── router.js
 ├── assets
-│   ├── css
-│   ├── img
-│   └── js
-│       ├── libs
-│       └── plugins
-├── build
+│   ├── css
+│   │   ├── h5bp.css
+│   │   └── index.css
+│   └── js
+│       ├── libs
+│       │   ├── almond.js
+│       │   ├── backbone.js
+│       │   ├── jquery.js
+│       │   ├── lodash.js
+│       │   └── require.js
+│       └── plugins
+│           └── backbone.layoutmanager.js
 ├── favicon.ico
+├── grunt.js
 ├── index.html
 └── test
     ├── jasmine
