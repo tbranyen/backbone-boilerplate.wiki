@@ -42,9 +42,9 @@ bbb init:todomvc
 
 [Source on GitHub](http://github.com/backbone-boilerplate/todomvc)
 
-## Github Viewer
+## GitHub Viewer
 
-The Github Viewer application demonstrates using an evented architecture.  It
+The GitHub Viewer application demonstrates using an evented architecture.  It
 was built integrating Twitter Bootstrap for its UI toolkit.  The app simply
 hits the GitHub API servers and presents all users for an organization, all
 their repos, and all recent commits on each project.
