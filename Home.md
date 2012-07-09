@@ -43,6 +43,7 @@ efficient code that will not bottleneck your users.
 ## Deployment options
 
 * [[Overview|Deployment options overview]]
+* [[Filesystem]]
 * [[Node.js (Express)]]
 * [[Apache]]
 * [[nginx]]

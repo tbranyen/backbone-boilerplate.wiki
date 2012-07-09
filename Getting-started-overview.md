@@ -14,6 +14,23 @@ integration.  While other boilerplates for Backbone.js exist, they may:
 * Not have example applications written utilizing it.
 * Impose far too much on your structure.
 
+## Project breakdown
+
+The [Backbone Boilerplate](https://github.com/tbranyen/backbone-boilerplate)
+project contains the entire boilerplate including all default configuration
+files necessary to power the build tool.  It is entirely possible to run the
+Boilerplate without a server (as would be recommended for any Phonegap
+application).  More on that is discussed in the [[Filesystem (without a
+server)]] section.
+
+[BBB](https://github.com/backbone-boilerplate/grunt-bbb) stands for [B]ackbone
+[B]oilerplate [B]uild and is the tool used for building the assets and serving
+the Backbone Boilerplate project locally.  This tool is built upon
+[Grunt](https://github.com/cowboy/grunt) for the build platform.  This provides
+an excellent foundation and the possibility of extending with any future Grunt
+plugins.  This tool requires [Node.js](http://nodejs.org) and is can be
+installed following the [[Installation]] instructions.
+
 ## Whats included?
 
 This project is build upon the hard work provided by the open source community.
