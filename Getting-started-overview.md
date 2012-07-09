@@ -20,7 +20,7 @@ This project is build upon the hard work provided by the open source community.
 Design decisions change frequently as this is a rapidly evolving field, this
 means bundled libraries are subject to change.
 
-### JavaScript
+### Third-party JavaScript
 
 Web application development:
 
@@ -38,17 +38,14 @@ View management:
 * [LayoutManager](https://github.com/tbranyen/backbone.layoutmanager) -
   (Composite view manager)
 
-### CSS
+### Third-party CSS
 
 * [H5BP](http://html5boilerplate.com) - (Sane web application default styles)
 
-## Filesystem structure
+### Filesystem structure
 
 The structure is fairly straightforward.  Application code and templates
-are placed inside the `app/` directory. The `main.js` file serves as the entry
-point into the application.  It sets up the application and initializes the
-`Router`.  Load all application-wide logic inside the `app.js` file, this is
-loaded before any other part of the application (including main.js).
+are placed inside the `app/` directory.
 
 All static assets are placed in the `assets/` directory.  Third-party
 JavaScript and CSS, images, and vendor files go here.
@@ -57,10 +54,6 @@ The `test/` directory contains two different testing harnesses, Jasmine and
 QUnit.  These are both fully wired up to work immediately with your
 application.  You can run either from the browser, by opening the respective
 `index.html` file contained within.
-
-`index.html` is your single point of entry to the application and since HTML5
-pushState is enabled all `404` requests will automatically forward to this page
-to enable client side routing.
 
 ``` unicode
 .
@@ -90,12 +83,63 @@ to enable client side routing.
     └── qunit
 ```
 
-## HTML5 History API
+### Files
 
-Like mentioned previously, Backbone Boilerplate enables `pushState` out of the
-box. It also attaches a click handler (by way of a script in `app/main.js`)
-that will automatically route all of your *relative* URLS that are also defined
-in your `app.Router`, through your application.
+These are files within the Backbone Boilerplate that hold special significance
+to the project.
 
-Any `absolute` URLS (like `http://google.com`) will be routed normally, along
-with any links that contain the `data-bypass` attribute.
+**Directory:** Application `app/`
+
+`app.js`
+
+Load all application-wide logic inside this file. This is loaded before any
+other script in the application.  This module will return a single object
+called app.  This object can be used as a global pub/sub for events, store
+additional properties (such as an apiHost), and contains the `useLayout`
+method.  More information can be found in the [[Using Layouts]] section.
+
+Use this file to add/configure plugins, add global app variables, and when you
+need to change your template configuration.
+
+`config.js`
+
+This is one of the two configuration files.  This is a RequireJS configuration
+file and you can read up more on the
+[options](http://requirejs.org/docs/api.html#config).  You will mostly use this
+file for updating your dependencies or adding new folder paths.  More
+information can be found in the [[Modules (RequireJS)]] section.
+
+`main.js`
+
+This file serves as the entry point into the application.  It sets up the
+application and initializes the `Router`.  This file also hijacks every link
+on the page allowing for `#route/` to be routed through the `Router`.
+
+`router.js`
+
+This file is your main application router.  Regardless if you use sub-routers
+or not, you should wire up your application state here.
+
+**Directory:** Static assets `assets/`
+
+`css/index.css`
+
+Since CSS doesn't have a module loader plugin like RequireJS, its not
+particularly easy to get files in without modifying `index.html`.  This project
+leverages `@import` statements to dynamically fetch stylesheets.  Whenever you
+add or remove a stylesheet, make sure its updated here.
+
+**Directory:** Root `/`
+
+`index.html`
+
+Is your single point of entry to the application and since HTML5 pushState is
+enabled all `404` requests will automatically forward to this page to enable
+client side routing.
+
+`grunt.js`
+
+The Gruntfile is the heart of the build system.  Any time you run `bbb`
+commands you should ensure settings are correct in here.  It has safe defaults,
+but if you add new stylesheets you will need to update this file.  More
+information can be found in the [[Build (Grunt)]] section.

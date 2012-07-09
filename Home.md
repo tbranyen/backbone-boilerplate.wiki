@@ -25,7 +25,6 @@ efficient code that will not bottleneck your users.
 ## How to structure
 
 * [[Overview|How to structure overview]]
-* [[Concept of a module]]
 * [[AMD with RequireJS]]
 
 ## View management
