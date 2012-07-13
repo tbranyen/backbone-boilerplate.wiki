@@ -35,7 +35,7 @@ correct paths.
 ```
 
 If you are interested in deploying your application where you do not have
-the priviledge of using asynchronous or built templates, you can easily swap
+the privilege of using asynchronous or built templates, you can easily swap
 out the `fetch` method to pull from the `index.html` file.
 
 ## PhoneGap
