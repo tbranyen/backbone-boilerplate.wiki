@@ -20,8 +20,7 @@ The [Backbone Boilerplate](https://github.com/tbranyen/backbone-boilerplate)
 project contains the entire boilerplate including all default configuration
 files necessary to power the build tool.  It is entirely possible to run the
 Boilerplate without a server (as would be recommended for any Phonegap
-application).  More on that is discussed in the [[Filesystem (without a
-server)]] section.
+application).  More on that is discussed in the [[Filesystem]] section.
 
 [BBB](https://github.com/backbone-boilerplate/grunt-bbb) stands for [B]ackbone
 [B]oilerplate [B]uild and is the tool used for building the assets and serving
