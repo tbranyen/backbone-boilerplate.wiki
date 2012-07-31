@@ -40,8 +40,6 @@ out the `fetch` method to pull from the `index.html` file.
 
 ## PhoneGap
 
-## 
+
 
 ## Adobe Air
-
-##

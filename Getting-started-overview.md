@@ -3,7 +3,7 @@ sized projects.  It started as a boilerplate and has since evolved into a
 robust development environment.  **Be that as it may, this is not an enterprise
 framework.** Essentially if your application starts to exceed 1MB in source
 (after optimizations), you will likely need to extend the defaults to
-accomdate.
+accommodate.
 
 This is the product of significant research and frustration.  Developers who
 have tried to configure RequireJS will appreciate the elegance of the

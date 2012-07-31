@@ -44,8 +44,8 @@ bbb init:todomvc
 
 ## GitHub Viewer
 
-The GitHub Viewer application demonstrates using an evented architecture.  It
-was built integrating Twitter Bootstrap for its UI toolkit.  The app simply
+The GitHub Viewer application demonstrates using an event-driven architecture.
+It was built integrating Twitter Bootstrap for its UI toolkit.  The app simply
 hits the GitHub API servers and presents all users for an organization, all
 their repos, and all recent commits on each project.
 
