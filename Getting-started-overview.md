@@ -27,7 +27,7 @@ application).  More on that is discussed in the [[Filesystem]] section.
 the Backbone Boilerplate project locally.  This tool is built upon
 [Grunt](https://github.com/cowboy/grunt) for the build platform.  This provides
 an excellent foundation and the possibility of extending with any future Grunt
-plugins.  This tool requires [Node.js](http://nodejs.org) and is can be
+plugins.  This tool requires [Node.js](http://nodejs.org) and can be
 installed following the [[Installation]] instructions.
 
 ## Whats included?
