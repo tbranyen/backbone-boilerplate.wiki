@@ -1,12 +1,8 @@
 Like all new tools, there is a learning curve before being super productive
 with Backbone Boilerplate.  Many of us learn from tutorials, others by example.
-If you have installed the build tool you will be able to initialize these
-examples directly into a directory, otherwise you can view their source code
-online.
 
-All the examples require the `bbb` tool to run or a compatible server script
-for each, you can find these scripts in the [[Overview|Deployment options
-overview]] section.
+All the examples use the `bbb` command, provided by 
+[grunt-bbb](https://github.com/backbone-boilerplate/grunt-bbb).
 
 ## Initialize examples with the build tool
 
@@ -20,11 +16,21 @@ bbb init
 inside an empty directory.  Once you have the base files installed you can
 execute any of the init commands per project.
 
-*Note: While you can run any of the init commands over existing init commands
-they will not reset the filesystem after each command.  Meaning if you run
-`bbb init:something` and then `bbb init:somethingelse` files from `something`
-may still exist in the filesystem.  Don't worry about them if you are just
-testing, but be aware they will exist.*
+**Note:** The `init` command will not reset the filesystem; running it multiple
+times may leave junk files lying around.
+
+## Tutorial
+
+``` bash
+# Initialize the tutorial.
+bbb init:tutorial
+
+# Run the server.
+bbb server
+```
+
+This will run the tutorial; simply open the link that appears in your Terminal
+to view it.
 
 ## TodoMVC
 
@@ -41,24 +47,3 @@ bbb init:todomvc
 ```
 
 [Source on GitHub](http://github.com/backbone-boilerplate/todomvc)
-
-## GitHub Viewer
-
-The GitHub Viewer application demonstrates using an event-driven architecture.
-It was built integrating Twitter Bootstrap for its UI toolkit.  The app simply
-hits the GitHub API servers and presents all users for an organization, all
-their repos, and all recent commits on each project.
-
-To initialize with bbb run:
-
-``` bash
-bbb init:githubviewer
-```
-
-[Live demo](http://githubviewer.org)
-
-[Source on GitHub](http://github.com/tbranyen/github-viewer)
-
-## Hacker News Mobile
-
-WIP
