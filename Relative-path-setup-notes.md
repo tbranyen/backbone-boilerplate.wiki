@@ -29,4 +29,6 @@ pathing. Here's how to fix it.
 
     `return $.ajax({ url: app.root + path }).then(function(contents) {`
 
+TO:
+
     `return $.ajax({ url: location.protocol + "//" + location.host+ '/' + app.root + path }).then(function(contents) {`
