@@ -26,4 +26,5 @@ pathing. Here's how to fix it.
     Backbone.history.start({ root: "backbone-demo/" });
 
 *** in app.js the url needs the protocal and host like this
+
     `url: location.protocol + "//" + location.host+ '/' + app.root + path`
