@@ -27,4 +27,6 @@ pathing. Here's how to fix it.
 
 *** in app.js the url needs the protocal and host like this
 
-    `url: location.protocol + "//" + location.host+ '/' + app.root + path`
+    `return $.ajax({ url: app.root + path }).then(function(contents) {`
+
+    `return $.ajax({ url: location.protocol + "//" + location.host+ '/' + app.root + path }).then(function(contents) {`
