@@ -32,7 +32,7 @@ installed following the [[Installation]] instructions.
 
 ## Whats included?
 
-This project is build upon the hard work provided by the open source community.
+This project is built upon the hard work provided by the open source community.
 Design decisions change frequently as this is a rapidly evolving field, this
 means bundled libraries are subject to change.
 
