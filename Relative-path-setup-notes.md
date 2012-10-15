@@ -32,3 +32,13 @@ pathing. Here's how to fix it.
 TO:
 
     `return $.ajax({ url: location.protocol + "//" + location.host+ '/' + app.root + path }).then(function(contents) {`
+
+
+
+*************************************************
+Another possible way only needs to change two places:
+* 1. In the index.html, change <base href="/"> to <base href="./">, this will get all the assets correctly.
+* 2. In the app.js, change root: "/" to root: window.location.pathname, will get the relative paths for templates and routing.
+
+Tried with my own app which lies under XXX:8080/myApp/, also tested under one more level, XXX:8080/examples/myApp/, using Tomcat Server.
+
