@@ -19,19 +19,6 @@ execute any of the init commands per project.
 **Note:** The `init` command will not reset the filesystem; running it multiple
 times may leave junk files lying around.
 
-## Tutorial
-
-``` bash
-# Initialize the tutorial.
-bbb init:tutorial
-
-# Run the server.
-bbb server
-```
-
-This will run the tutorial; simply open the link that appears in your Terminal
-to view it.
-
 ## TodoMVC
 
 The TodoMVC application was originally designed by [Jerome
