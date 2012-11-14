@@ -26,6 +26,8 @@ efficient code that will not bottleneck your users.
 
 * [[Overview|How to structure overview]]
 * [[AMD with RequireJS]]
+* [[Creating a Module]]
+* [[Adding plugins and libraries]]
 
 ## View management
 
