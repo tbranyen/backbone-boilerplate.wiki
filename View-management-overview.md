@@ -27,6 +27,7 @@ LayoutManager offers several methods to insert and set nested Views.  If you wan
 *Inside router.js*
 ``` javascript
 // Inside the index route.
+index: function() {
   // Use the layout defined above, create a new Backbone.View and insert it
   // into the header, and then render.
   app.useLayout().setView("header", new Backbone.View({
