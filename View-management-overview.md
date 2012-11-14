@@ -40,3 +40,5 @@ index: function() {
   })).render();
 }
 ```
+
+Later on if you wished to reference that created layout, you could simply use `app.layout`.
