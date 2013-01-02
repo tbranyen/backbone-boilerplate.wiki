@@ -40,8 +40,8 @@ means bundled libraries are subject to change.
 
 Web application development:
 
-* [jQuery 1.7.2](http://jquery.com) - (DOM manip, AJAX, etc)
-* [Lo-Dash 0.3.1](http://lodash.com) - (Functional utilities)
+* [jQuery](http://jquery.com) - (DOM manip, AJAX, etc)
+* [Lo-Dash](http://lodash.com) - (Functional utilities)
 * [Backbone.js](http://backbonejs.org) - (Application structure)
 
 Module management:
@@ -60,10 +60,10 @@ View management:
 
 ### Filesystem structure
 
-The structure is fairly straightforward.  Application code and templates
+The structure is fairly straightforward.  Application code, Stylesheets, and templates
 are placed inside the `app/` directory.
 
-All static assets are placed in the `assets/` directory.  Third-party
+All static assets are placed in the `vendor/` directory.  Third-party
 JavaScript and CSS, images, and vendor files go here.
 
 The `test/` directory contains two different testing harnesses, Jasmine and
@@ -77,22 +77,29 @@ application.  You can run either from the browser, by opening the respective
 │   ├── app.js
 │   ├── config.js
 │   ├── main.js
-│   └── router.js
-├── assets
-│   ├── css
-│   │   ├── h5bp.css
-│   │   └── index.css
+│   ├── router.js
+│   └── styles
+│   |   └── index.css
+├── vendor
+│   ├── h5bp
+│   │   └── css
+│   │   |   ├── main.css
+│   │   |   └── normalize.css
+│   └── jam
+│   |   ├── backbone
+│   |   ├── backbone.layoutmanager
+│   |   ├── jquery
+│   |   ├── lodash
+│   |   ├── underscore
+│   |   ├── require.config.js
+│   |   └── require.js
 │   └── js
-│       ├── libs
-│       │   ├── almond.js
-│       │   ├── backbone.js
-│       │   ├── jquery.js
-│       │   ├── lodash.js
-│       │   └── require.js
-│       └── plugins
-│           └── backbone.layoutmanager.js
+│   |   ├── libs
+│   |   │   ├── almond.js
+│   |   │   └── require.js
 ├── favicon.ico
 ├── grunt.js
+├── package.json
 ├── index.html
 └── test
     ├── jasmine
@@ -136,7 +143,7 @@ on the page allowing for `#route/` to be routed through the `Router`.
 This file is your main application router.  Regardless if you use sub-routers
 or not, you should wire up your application state here.
 
-**Directory:** Static assets `assets/`
+**Directory:** Stylesheets `app/styles/`
 
 `css/index.css`
 
@@ -144,6 +151,10 @@ Since CSS doesn't have a module loader plugin like RequireJS, its not
 particularly easy to get files in without modifying `index.html`.  This project
 leverages `@import` statements to dynamically fetch stylesheets.  Whenever you
 add or remove a stylesheet, make sure its updated here.
+
+**Directory:** Third-party assets `vendor/`
+
+All third-party javascript and stylesheets should be added within this directory. Stylesheets can be loaded using the `@import` statement within `app/styles/index.css`. Javascript files can be loaded by adding an additional path to the js file within `app/config.js` and using RequireJS to load the plugin where needed.
 
 **Directory:** Root `/`
 
