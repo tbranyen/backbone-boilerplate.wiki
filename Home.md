@@ -14,6 +14,7 @@ efficient code that will not bottleneck your users.
 
 * [[Overview|Getting started overview]]
 * [[Installation]]
+* [[QuickStart]]
 * [[Running examples]]
 
 ## Configuration
