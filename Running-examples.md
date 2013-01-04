@@ -1,36 +1,10 @@
 Like all new tools, there is a learning curve before being super productive
 with Backbone Boilerplate.  Many of us learn from tutorials, others by example.
 
-All the examples use the `bbb` command, provided by 
-[grunt-bbb](https://github.com/backbone-boilerplate/grunt-bbb).
+Current examples of Backbone Boilerplate can be found below.
 
-## Initialize examples with the build tool
+## GitHub Viewer
 
-Before you can initialize any example applications using the build tool, you
-will need to run:
+An example Backbone Boilerplate application that connects to the GitHub REST API and displays users from organizations. Users can then be clicked to retrieve their repositories. Finally, a repository can be clicked and recent commits displayed.
 
-``` bash
-bbb init
-```
-
-inside an empty directory.  Once you have the base files installed you can
-execute any of the init commands per project.
-
-**Note:** The `init` command will not reset the filesystem; running it multiple
-times may leave junk files lying around.
-
-## TodoMVC
-
-The TodoMVC application was originally designed by [Jerome
-Gravel-Niquet](https://github.com/jeromegn) and has since been turned into a
-full [GitHub resource project](https://github.com/addyosmani/todomvc) by [Addy
-Osmani](https://github.com/addyosmani).  It has since been adapted to utilize
-the Backbone Boilerplate.
-
-To initialize with bbb run:
-
-``` bash
-bbb init:todomvc
-```
-
-[Source on GitHub](http://github.com/backbone-boilerplate/todomvc)
+[Source on GitHub](http://github.com/tbranyen/github-viewer)
