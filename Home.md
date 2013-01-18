@@ -29,7 +29,7 @@ efficient code that will not bottleneck your users.
 * [[AMD with RequireJS]]
 * [[Creating a module]]
 * [[Adding plugins and libraries]]
-* [[Using events to keep modules decoupled]]
+* [[Keeping modules loosly coupled with events]]
 
 ## View management
 
