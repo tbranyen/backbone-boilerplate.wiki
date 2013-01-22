@@ -1,4 +1,4 @@
-Backbone-Boilerplate help you keep your module loosely coupled.
+Backbone-Boilerplate help you keep your module loosely coupled via the use of an EventManager.
 
 > Many design patterns are actually solutions to the problem of tight coupling. If two components are tightly coupled, it means that one component has direct knowledge of the other in such a way that a change to one of the components often necessitates a change to the other component.  
 > [ ... ]  
@@ -40,6 +40,10 @@ new Parent({
 ```
 
 Also, you may leverage [LayoutManager views' event bubbling][3] to manage UI based events.
+
+## Sources
++ http://addyosmani.com/largescalejavascript/#mediatorpattern
++ http://fr.slideshare.net/nzakas/scalable-javascript-application-architecture-2012
 
 [1]: http://shop.oreilly.com/product/0636920025245.do
 [2]: http://backbonejs.org/#Events
