@@ -1,9 +1,9 @@
 Backbone-Boilerplate help you keep your module loosely coupled.
 
 > Many design patterns are actually solutions to the problem of tight coupling. If two components are tightly coupled, it means that one component has direct knowledge of the other in such a way that a change to one of the components often necessitates a change to the other component.  
-> [ ... ]
+> [ ... ]  
 > Loose coupling is achieved by limiting each component’s knowledge of the larger system. In essence, every component needs to be as dumb as possible to ensure loose coupling. The less a component knows, the better off the entire system tends to be.  
-> - [_Maintainable JavaScript_ by Nicholas C. Zakas (O'reilly)][1]
+> – [_Maintainable JavaScript_ by Nicholas C. Zakas (O'reilly)][1]
 
 ## Global EventManager
 
