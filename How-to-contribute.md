@@ -1,5 +1,3 @@
-## Contributing to Backbone Boilerplate ##
-
 ### Filing an issue ###
 
 You're using Backbone Boilerplate and something doesn't appear to function the
