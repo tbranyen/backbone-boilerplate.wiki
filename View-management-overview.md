@@ -3,7 +3,7 @@ Backbone has a major deficiency when it comes to managing Views effectively.  Ev
 In order to provide developers with defaults to make development easier, the [Backbone.LayoutManager](https://github.com/tbranyen/backbone.layoutmanager) library has been directly integrated.  Many developers, however, have reported success using an alternative library called [Backbone.Marionette](https://github.com/marionettejs/backbone.marionette).  This can be configured with Backbone Boilerplate using the following [guide](https://github.com/marionettejs/backbone.marionette/wiki/Integrate-backbone-boilerplate-and-backbone.marionette).
 
 ## Getting started ##
-View design and structure will make significantly more sense after reading the documentation for LayoutManager.  http://tbranyen.github.com/backbone.layoutmanager/
+View design and structure will make significantly more sense after reading the documentation for LayoutManager.  https://github.com/tbranyen/backbone.layoutmanager/
 
 ### The `useLayout` method ###
 
