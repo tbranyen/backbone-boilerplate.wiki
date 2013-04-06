@@ -7,7 +7,7 @@ Backbone-Boilerplate help you keep your module loosely coupled via the use of an
 
 ## Global EventManager
 
-In Backbone-Boilerplate, this is achieve by encouraging the use of a global EventManager (an implementation of the pub/sub pattern). `app.js` extend [Backbone.Events][2] and expose the same API. For example:
+In Backbone-Boilerplate, this is achieved by encouraging the use of a global EventManager (an implementation of the pub/sub pattern). `app.js` extend [Backbone.Events][2] and expose the same API. For example:
 
 ```javascript
 define([ 'app' ], function( app ) {
