@@ -76,34 +76,56 @@ application.  You can run either from the browser, by opening the respective
 ├── app
 │   ├── app.js
 │   ├── config.js
+│   ├── img
 │   ├── main.js
+│   ├── modules
 │   ├── router.js
-│   └── styles
-│   |   └── index.css
-├── vendor
-│   ├── h5bp
-│   │   └── css
-│   │   |   ├── main.css
-│   │   |   └── normalize.css
-│   └── jam
-│   |   ├── backbone
-│   |   ├── backbone.layoutmanager
-│   |   ├── jquery
-│   |   ├── lodash
-│   |   ├── underscore
-│   |   ├── require.config.js
-│   |   └── require.js
-│   └── js
-│   |   ├── libs
-│   |   │   ├── almond.js
-│   |   │   └── require.js
+│   ├── styles
+│   │   └── index.css
+│   └── templates
+├── component.json
+├── contributing.md
 ├── favicon.ico
-├── grunt.js
-├── package.json
+├── Gruntfile.js
 ├── index.html
-└── test
-    ├── jasmine
-    └── qunit
+├── license
+├── package.json
+├── readme.md
+├── test
+│   ├── jasmine
+│   │   ├── index.html
+│   │   ├── spec
+│   │   │   ├── boilerplate
+│   │   │   │   └── router.spec.js
+│   │   │   └── example.spec.js
+│   │   └── test-runner.js
+│   ├── mocha
+│   │   ├── index.html
+│   │   ├── test-runner.js
+│   │   └── tests
+│   │       ├── boilerplate
+│   │       │   └── router.js
+│   │       └── example.js
+│   └── qunit
+│       ├── index.html
+│       ├── test-runner.js
+│       └── tests
+│           ├── boilerplate
+│           │   └── router.js
+│           └── example.js
+└── vendor
+    ├── bower
+    │   ├── almond
+    │   └── html5-boilerplate
+    └── jam
+        ├── backbone
+        ├── backbone.layoutmanager
+        ├── bbb-layoutmanager
+        ├── jquery
+        ├── lodash
+        ├── require.config.js
+        ├── require.js
+        └── underscore
 ```
 
 ### Files
