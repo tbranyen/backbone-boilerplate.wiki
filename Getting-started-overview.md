@@ -66,10 +66,9 @@ are placed inside the `app/` directory.
 All static assets are placed in the `vendor/` directory.  Third-party
 JavaScript and CSS, images, and vendor files go here.
 
-The `test/` directory contains two different testing harnesses, Jasmine and
-QUnit.  These are both fully wired up to work immediately with your
-application.  You can run either from the browser, by opening the respective
-`index.html` file contained within.
+The `test/` directory contains three different testing harnesses, Mocha, Jasmine and
+QUnit.  These are fully wired up to work immediately with your application.
+You can run from the browser, by opening the respective url (`mocha|jasmine|qunit`) http://localhost:8000/test/mocha/.  For CI, use the Grunt plugins to run your tests headless.  You can also use Karma to load your tests.
 
 ``` unicode
 .
