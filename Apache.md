@@ -16,7 +16,7 @@ RewriteEngine on
 
 # Map resources to development
 RewriteRule ^app/(.*)$ app/$1 [NC,L]
-RewriteRule ^assets/(.*)$ assets/$1 [NC,L]
+RewriteRule ^vendor/(.*)$ vendor/$1 [NC,L]
 
 # These conditions ensure that the file does not exist and that the current
 # request URI is not the index.
@@ -38,8 +38,8 @@ RewriteEngine on
 
 # Map resources to release distribution
 RewriteRule ^app/(.*)$ dist/release/$1 [NC,L]
-RewriteRule ^assets/js/libs/(.*)$ dist/release/$1 [NC,L]
-RewriteRule ^assets/css/(.*)$ dist/release/$1 [NC,L]
+RewriteRule ^source.js$ dist/release/source.js [NC,L]
+RewriteRule ^app/styles/index.css$ dist/release/app/styles/index.css [NC,L]
 
 # These conditions ensure that the file does not exist and that the current
 # request URI is not the index.
