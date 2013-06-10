@@ -57,8 +57,9 @@ efficient code that will not bottleneck your users.
 ## Testing
 
 * [[Overview|Testing overview]]
-* [[Jasmine]]
 * [[QUnit]]
+* [[Mocha]]
+* [[Jasmine]]
 
 ## Miscellaneous
 
