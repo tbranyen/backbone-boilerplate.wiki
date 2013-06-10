@@ -7,7 +7,7 @@ Backbone Boilerplate provide basic structure to help you get up and running with
 
 First of all, you'll find three folder in `./test/`. Each of those is a different test
 framework. You should choose the one better who better fits your taste (feel free to delete
-the other folders). Checkout [Frameworks](#test-frameworks) section to know more.
+the other folders). Checkout [Test frameworks](#wiki-test-frameworks) section to know more.
 
 Next, BBB uses the [Karma test runner](http://karma-runner.github.io/) to easily launch your
 tests in different real browser and environments. To get an idea, just run `grunt test`
