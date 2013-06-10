@@ -60,6 +60,6 @@ Every new test you create must be added to the `test-runner.js` `files` array. T
 
 Simply run `grunt test` in the root of your project to start the test suite.
 
-### Trouble shoot
+### Troubleshoot
 
 If you have trouble running Karma, make sure the browser you're using is setted up correctly in your console path. If you installed the browser out of the usual path (or if you're on windows 64bits), Karma won't find it in it's defaults search folder. It'll then need to be told where to find them. [More information on the Karma documentation](http://karma-runner.github.io/0.8/config/browsers.html).
