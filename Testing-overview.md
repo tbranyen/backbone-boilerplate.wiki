@@ -10,7 +10,7 @@ framework. You should choose the one better who better fits your taste (feel fre
 the other folders). Checkout [Frameworks](#test-frameworks) section to know more.
 
 Next, BBB uses the [Karma test runner](http://karma-runner.github.io/) to easily launch your
-tests in different real browser and environnements. To get an idea, just run `grunt test`
+tests in different real browser and environments. To get an idea, just run `grunt test`
 in the root of a fresh BBB installation to run the example tests included.
 
 
@@ -22,14 +22,14 @@ Three test frameworks are available by default: [QUnit](http://qunitjs.com/), [M
 ### QUnit
 http://qunitjs.com/
 
-**QUnit** is a TDD (_Test driven developpement_) framework maintained by the jQuery foundation. It has a great reputation amongst the community and have good documentation. It is really easy to get QUnit up and running.
+**QUnit** is a TDD _(Test driven development)_ framework maintained by the jQuery foundation. It has a great reputation among the community and have good documentation. It is really easy to get QUnit up and running.
 
 It is mostly suited for browser testing, but some server implementation have been done. It is appreciated for its simplicity.
 
 ### Mocha
 http://visionmedia.github.io/mocha/
 
-**Mocha** is a style agnostic (configurable as TDD or BDD) framework. It is mostly know in the Node.js world as it is developped by Express creator. Although, support in the browser is just as good as the others. It is often preferred for its very clean and declarative syntax, but is longuer to get up and running from scratch.
+**Mocha** is a style agnostic (configurable as TDD or BDD) framework. It is mostly know in the Node.js world as it is developed by Express creator. Although, support in the browser is just as good as the others. It is often preferred for its very clean and declarative syntax, but is longer to get up and running from scratch.
 
 Note that Mocha don't come with an Assertion library. By default BBB include [Chai](http://chaijs.com/) setted up with the `expect` syntax.
 
@@ -40,7 +40,7 @@ By default, BBB set
 ### Jasmine
 http://pivotal.github.io/jasmine/
 
-**Jasmine** is a BDD (_Behavior driven developpement_) framework. It runs in both Node.js and the browser. Getting it up and running is very easy.
+**Jasmine** is a BDD _(Behavior driven development)_ framework. It runs in both Node.js and the browser. Getting it up and running is very easy.
 
 It have a very complete API (extra stuff like Spies are bundle in by default), but have a pretty bad asynchronous testing API. (We won't recommend Jasmine as our first choice)
 
@@ -62,4 +62,4 @@ Simply run `grunt test` in the root of your project to start the test suite.
 
 ### Troubleshoot
 
-If you have trouble running Karma, make sure the browser you're using is setted up correctly in your console path. If you installed the browser out of the usual path (or if you're on windows 64bits), Karma won't find it in it's defaults search folder. It'll then need to be told where to find them. [More information on the Karma documentation](http://karma-runner.github.io/0.8/config/browsers.html).
+If you have trouble running Karma, make sure the browser you're using is set up correctly in your console path. If you installed the browser out of the usual path (or if you're on windows 64bits), Karma won't find it in it's defaults search folder. It'll then need to be told where to find them. [More information on the Karma documentation](http://karma-runner.github.io/0.8/config/browsers.html).
