@@ -1,22 +1,23 @@
 Before you can start using the Backbone Boilerplate you need to install it! :D
 
-### Using the scaffolding tool (Preferred method)
+### Using the Yeoman generator (Preferred method)
 
-In order to use the scaffolding tool, you will need the following:
+In order to use the scaffolding tool, you will need to install [node.js](http://nodejs.org/). Once that's done, you need to install some packages:
 
-- [node.js](http://nodejs.org/)
-- [grunt](http://gruntjs.com/)
-- [grunt-bbb](https://github.com/backbone-boilerplate/grunt-bbb)
+``` bash
+npm install -g yo generator-bbb grunt-cli bower jamjs karma
+```
+
+Most of these packages are there to help you build, test and manage assets in your project. Only `yo`and `generator-bbb` really are related to the scaffolding.
 
 To initialize a new project, simply run:
 
 ``` bash
-mkdir myproject
-cd myproject
-bbb init
+yo bbb my-project/
 ```
 
-This will build the entire boilerplate into your directory.
+This will prompt you with some question about your preferences, then build the entire
+boilerplate into your directory.
 
 ### Downloading an archive
 
@@ -34,8 +35,8 @@ This will download the latest boilerplate into your application directory
 and clean out all the unnecessary git remnants.
 
 ``` bash
-mkdir myproject
-cd myproject
+mkdir my-project/
+cd my-project/
 git clone https://github.com/tbranyen/backbone-boilerplate.git .
 rm -rf .git*
 ```
