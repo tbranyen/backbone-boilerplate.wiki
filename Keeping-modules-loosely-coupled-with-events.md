@@ -7,29 +7,32 @@ Backbone-Boilerplate help you keep your module loosely coupled via the use of an
 
 ## Global EventManager
 
-In Backbone-Boilerplate, this is achieved by encouraging the use of a global EventManager (an implementation of the pub/sub pattern). `app.js` extend [Backbone.Events][2] and expose the same API. For example:
+In Backbone-Boilerplate, this is achieved by encouraging the use of a global EventManager (an implementation of the pub/sub pattern). The `app` base module extend [Backbone.Events][2] exposing the same API. For example:
 
-```javascript
-define([ 'app' ], function( app ) {
+``` javascript
+// Listening to events
+define(function( require ) {
+    var app = require('app');
     app.on('global:event', function() {
         console.log('global:event was fired');
     });
 });
 
-define([ 'app' ], function( app ) {
-    app.trigger('global:event');
+// Triggering events
+define(function( require ) {
+    require('app').trigger('global:event');
 });
 ```
 
-A good practice to prevent naming collision is to `namespace` every global events you send like this `<namespace>:<event>`.
+A good practice to prevent naming collision is to _namespace_ every global events you send; like this: `<namespace>:<event>`.
 
-_Also note that from Backbone 0.9.9, the global `Backbone` is also an event manager and could be use the same way as `app.js` module event functionnality._
+Starting with Backbone 0.9.9, the global `Backbone` object is also an event manager and can be use the same way `app` can.
 
 ## Local EventManager
 
-If you need more separation between your modules, you can always create local event manage inside your modules, for example:
+If you need more separation between your modules, you can create a local event manager inside your modules, for example:
 
-```javascript
+``` javascript
 var eventManager = _.extend( {}, Backbone.Events );
 
 new Parent({
@@ -39,7 +42,7 @@ new Parent({
 });
 ```
 
-Also, you may leverage [LayoutManager views' event bubbling][3] to manage UI based events.
+You may also leverage [LayoutManager views' event bubbling][3] to manage UI based events.
 
 ## Sources
 + http://addyosmani.com/largescalejavascript/#mediatorpattern
