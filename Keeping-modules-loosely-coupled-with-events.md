@@ -12,15 +12,15 @@ In Backbone-Boilerplate, this is achieved by encouraging the use of a global Eve
 ``` javascript
 // Listening to events
 define(function( require ) {
-    var app = require('app');
-    app.on('global:event', function() {
-        console.log('global:event was fired');
+    var app = require("app");
+    app.on("global:event", function() {
+        console.log("global:event was fired");
     });
 });
 
 // Triggering events
 define(function( require ) {
-    require('app').trigger('global:event');
+    require("app").trigger("global:event");
 });
 ```
 
