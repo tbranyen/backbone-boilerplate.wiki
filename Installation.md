@@ -5,10 +5,12 @@ Before you can start using the Backbone Boilerplate you need to install it! :D
 In order to use the scaffolding tool, you will need to install [Node.js](http://nodejs.org/). Once that's done, you need to install some packages:
 
 ``` bash
-# Install any of these dependencies that you do not currently have.  Please wait until process exits.
+# Install any of these dependencies that you do not currently have.
+# Please wait until process exits.
 npm install -gq generator-bbb
 
-# If for some reason the above command did not seem to correctly install all dependencies, run:
+# If for some reason the above command did not seem to correctly install all
+# dependencies, run:
 npm install -gq yo grunt-cli bower jamjs
 ```
 
