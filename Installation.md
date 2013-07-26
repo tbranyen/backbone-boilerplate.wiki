@@ -41,5 +41,5 @@ This will download the latest boilerplate into your application directory
 and gets you started with the most recent commit.
 
 ``` bash
-git clone --depth 0 https://github.com/tbranyen/backbone-boilerplate.git my-project
+git clone https://github.com/backbone-boilerplate/backbone-boilerplate.git my-project --depth 1
 ```
