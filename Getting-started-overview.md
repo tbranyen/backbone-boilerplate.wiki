@@ -58,8 +58,7 @@ Module management:
 The structure is fairly straightforward.  Application code, Stylesheets, and templates
 are placed inside the `app/` directory.
 
-All static assets are placed in the `vendor/` directory.  Third-party
-JavaScript and CSS, images, and vendor files go here.
+Third-party static assets go into the `vendor/` directory.  After you install Backbone Boilerplate you'll have a folder `vendor/bower` which is where all bower packages are installed.
 
 The `test/` directory contains three different testing harnesses, Mocha, Jasmine and
 QUnit.  These are fully wired up to work immediately with your application.
@@ -69,9 +68,9 @@ You can run from the browser, by opening the respective url (`mocha|jasmine|quni
 .
 ├── app
 │   ├── app.js
+│   ├── bootstrap.js
 │   ├── config.js
 │   ├── img
-│   ├── main.js
 │   ├── modules
 │   ├── router.js
 │   ├── styles
@@ -87,39 +86,23 @@ You can run from the browser, by opening the respective url (`mocha|jasmine|quni
 ├── readme.md
 ├── test
 │   ├── jasmine
-│   │   ├── index.html
-│   │   ├── spec
-│   │   │   ├── boilerplate
-│   │   │   │   └── router.spec.js
-│   │   │   └── example.spec.js
-│   │   └── test-runner.js
+│   │   └── spec
 │   ├── mocha
-│   │   ├── index.html
-│   │   ├── test-runner.js
 │   │   └── tests
-│   │       ├── boilerplate
-│   │       │   └── router.js
-│   │       └── example.js
 │   └── qunit
-│       ├── index.html
-│       ├── test-runner.js
 │       └── tests
-│           ├── boilerplate
-│           │   └── router.js
-│           └── example.js
 └── vendor
-    ├── bower
-    │   ├── almond
-    │   └── html5-boilerplate
-    └── jam
+    └── bower
+        ├── almond
         ├── backbone
-        ├── backbone.layoutmanager
-        ├── bbb-layoutmanager
+        ├── chai
+        ├── html5-boilerplate
+        ├── jasmine
         ├── jquery
         ├── lodash
-        ├── require.config.js
-        ├── require.js
-        └── underscore
+        ├── mocha
+        ├── qunit
+        └── requirejs
 ```
 
 ### Files
@@ -148,11 +131,10 @@ file and you can read up more on the
 file for updating your dependencies or adding new folder paths.  More
 information can be found in the [[Modules (RequireJS)]] section.
 
-`main.js`
+`bootstrap.js`
 
 This file serves as the entry point into the application.  It sets up the
-application and initializes the `Router`.  This file also hijacks every link
-on the page allowing for `#route/` to be routed through the `Router`.
+application and initializes the `Router`.
 
 `router.js`
 
@@ -180,9 +162,12 @@ Is your single point of entry to the application and since HTML5 pushState is
 enabled all `404` requests will automatically forward to this page to enable
 client side routing.
 
-`grunt.js`
+You'll notice some odd looking comments in this file that look something like:
 
-The Gruntfile is the heart of the build system.  Any time you run `bbb`
-commands you should ensure settings are correct in here.  It has safe defaults,
-but if you add new stylesheets you will need to update this file.  More
-information can be found in the [[Build (Grunt)]] section.
+`<!-- build:[src] /source.min.js -->` and `  <!-- /build -->`
+
+These are used during build time to specify what file path to use.  This happens for both the source and the styles.  The value inside of the `[]` is the attribute to change, and the following value is the replacement.  This allows us to not require a template or specific server to test your code.  You can use any server with Backbone Boilerplate hassle-free, just point to the directory and disable `pushState` (unless your server is configured to support it).
+
+`Gruntfile.js`
+
+The Gruntfile is the heart of the build system.  The original Backbone Boilerplate was built along side Grunt and was able to influence early development of tasks.  It has since become an industry standard and Backbone Boilerplate is compatible with the latest version.  All of the tasks have associated documentation can be looked up if the defaults don't work for you.
