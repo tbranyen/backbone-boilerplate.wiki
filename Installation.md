@@ -6,7 +6,7 @@ In order to use the scaffolding tool, you will need to install [Node.js](http://
 
 ``` bash
 # Install any of these dependencies that you do not currently have.  Please wait until process exits.
-npm install -gq yo generator-bbb grunt-cli bower
+npm install -gq yo generator-bbb grunt-cli bower jam
 ```
 
 Most of these packages are there to help you build, test and manage assets in your project. Only `yo`and `generator-bbb` really are related to the scaffolding.
