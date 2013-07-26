@@ -17,7 +17,7 @@
 * [[AMD with RequireJS]]
 * [[Creating a module]]
 * [[Adding plugins and libraries]]
-* [[Keeping modules loosely coupled with events]]
+* [[Event-driven modules]]
 
 **View management**
 
