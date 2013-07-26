@@ -17,14 +17,6 @@
 * [[AMD with RequireJS]]
 * [[Creating a module]]
 * [[Adding plugins and libraries]]
-* [[Event-driven modules]]
-
-**View management**
-
-* [[Overview|View management overview]]
-* [[Working with templates]]
-* [[Using Layouts]]
-* [[Composite Views]]
 
 **Build process**
 
