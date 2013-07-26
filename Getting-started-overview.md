@@ -49,11 +49,6 @@ Module management:
 * [RequireJS](http://requirejs.org) - (Development module loader)
 * [Almond](https://github.com/jrburke/almond) - (Production module loader)
 
-View management:
-
-* [LayoutManager](https://github.com/tbranyen/backbone.layoutmanager) -
-  (Composite view manager)
-
 ### Third-party CSS
 
 * [H5BP](http://html5boilerplate.com) - (Sane web application default styles)
