@@ -68,9 +68,9 @@ You can run from the browser, by opening the respective url (`mocha|jasmine|quni
 .
 ├── app
 │   ├── app.js
-│   ├── bootstrap.js
 │   ├── config.js
 │   ├── img
+│   ├── main.js
 │   ├── modules
 │   ├── router.js
 │   ├── styles
