@@ -14,4 +14,4 @@ Long term benefits are often:
 
 * A more readable and maintainable codebase.
 * A consistently optimizd release file size.
-* Encourages files to serve a specific purpose instead of conflation.
+* Encouraging files to serve a specific purpose instead of conflation.
