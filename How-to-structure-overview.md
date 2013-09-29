@@ -6,7 +6,7 @@ requested.
 This method of coding has a lot of immediate benefits:
 
 * Dependency tracking to only build what you use.
-* Encourages files that serve a specific purpose instead of conflation.
+* Easy integration with existing popular web frameworks.
 * Only expose what you want others to consume.
 * Test files independently.
 
@@ -14,4 +14,4 @@ Long term benefits are often:
 
 * A more readable and maintainable codebase.
 * A consistently optimizd release file size.
-* Easy integration with existing popular web frameworks.
+* Encourages files to serve a specific purpose instead of conflation.
