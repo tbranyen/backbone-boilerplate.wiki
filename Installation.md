@@ -25,7 +25,7 @@ to use the scaffolding tool.
 ``` bash
 # Install any of these dependencies that you do not currently have.  Please
 # wait until the process exits.
-npm i -gq generator-bbb yo bower grunt-cli
+npm i -gq bower generator-bbb yo grunt-cli
 ```
 
 To initialize a new project, simply run:
