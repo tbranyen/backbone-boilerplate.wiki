@@ -1,6 +1,6 @@
 Before you can start using the Backbone Boilerplate you need to install it! :D
 
-### Using the Yeoman generator (Preferred method)
+### Using the Yeoman generator (Experimental method)
 
 In order to use the scaffolding tool, you will need to install [Node.js](http://nodejs.org/). Once that's done, you need to install some packages:
 
