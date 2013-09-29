@@ -1,6 +1,3 @@
-Testing Overview
-===========================
-
 **This wiki is based on the structure present in BBB `WIP` branch**
 
 Backbone Boilerplate provide basic structure to help you get up and running with your tests.
