@@ -60,37 +60,27 @@ are placed inside the `app/` directory.
 
 Third-party static assets go into the `vendor/` directory.  After you install Backbone Boilerplate you'll have a folder `vendor/bower` which is where all bower packages are installed.
 
-The `test/` directory contains three different testing harnesses, Mocha, Jasmine and
-QUnit.  These are fully wired up to work immediately with your application.
-You can run from the browser, by opening the respective url (`mocha|jasmine|qunit`) http://localhost:8000/test/mocha/.  For CI, use the Grunt plugins to run your tests headless.  You can also use Karma to load your tests.
+The `test/` directory contains a configuration suitable for running QUnit, Mocha, or Jasmine tests.
 
 ``` unicode
 .
 ├── app
-│   ├── app.js
-│   ├── config.js
 │   ├── img
-│   ├── main.js
 │   ├── modules
-│   ├── router.js
+│   ├── templates
 │   ├── styles
 │   │   └── index.css
-│   └── templates
-├── component.json
-├── contributing.md
-├── favicon.ico
-├── Gruntfile.js
-├── index.html
-├── license
-├── package.json
-├── readme.md
+│   ├── app.js
+│   ├── config.js
+│   ├── main.js
+│   └── router.js
 ├── test
 │   ├── jasmine
-│   │   └── spec
+│   │   └── specs
 │   ├── mocha
-│   │   └── tests
+│   │   └── specs
 │   └── qunit
-│       └── tests
+│       └── specs
 └── vendor
     └── bower
         ├── almond
@@ -102,7 +92,19 @@ You can run from the browser, by opening the respective url (`mocha|jasmine|quni
         ├── lodash
         ├── mocha
         ├── qunit
-        └── requirejs
+        ├── requirejs
+        └── sinon
+├── .bowerrc
+├── .gitignore
+├── .travis.yml
+├── bower.json
+├── CONTRIBUTING.md
+├── favicon.ico
+├── Gruntfile.js
+├── index.html
+├── LICENSE
+├── package.json
+└── README.md
 ```
 
 ### Files
@@ -115,10 +117,8 @@ to the project.
 `app.js`
 
 Load all application-wide logic inside this file. This is loaded before any
-other script in the application.  This module will return a single object
-called app.  This object can be used as a global pub/sub for events, store
-additional properties (such as an apiHost), and contains the `useLayout`
-method.  More information can be found in the [[Using Layouts]] section.
+other script in the application except for `app/main.js`.  This module will return a single object
+called `app`.
 
 Use this file to add/configure plugins, add global app variables, and when you
 need to change your template configuration.
@@ -131,10 +131,12 @@ file and you can read up more on the
 file for updating your dependencies or adding new folder paths.  More
 information can be found in the [[Modules (RequireJS)]] section.
 
-`bootstrap.js`
+`main.js`
 
 This file serves as the entry point into the application.  It sets up the
 application and initializes the `Router`.
+
+This file runs immediately after RequireJS is loaded on the page.
 
 `router.js`
 
@@ -143,7 +145,7 @@ or not, you should wire up your application state here.
 
 **Directory:** Stylesheets `app/styles/`
 
-`css/index.css`
+`index.css`
 
 Since CSS doesn't have a module loader plugin like RequireJS, its not
 particularly easy to get files in without modifying `index.html`.  This project
@@ -152,7 +154,7 @@ add or remove a stylesheet, make sure its updated here.
 
 **Directory:** Third-party assets `vendor/`
 
-All third-party javascript and stylesheets should be added within this directory. Stylesheets can be loaded using the `@import` statement within `app/styles/index.css`. Javascript files can be loaded by adding an additional path to the js file within `app/config.js` and using RequireJS to load the plugin where needed.
+All third-party javascript and stylesheets should be added within this directory. Stylesheets can be loaded using the `@import` statement within `app/styles/index.css`. Load JavaScript through RequireJS by updating the paths configuration to point to the dependency's distribution.  Determine if the library is AMD compatible.  If it is not, you will need to [shim](http://requirejs.org/docs/api.html#config-shim) it.
 
 **Directory:** Root `/`
 
