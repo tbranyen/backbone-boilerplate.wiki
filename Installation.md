@@ -38,7 +38,7 @@ You will then be prompted with questions about your development preferences
 which will customize the application scaffold.
 
 Once you complete the questions, the file structure will be built out into a
-folder named `my-project`.
+folder named my-project.
 
 ### Downloading an archive
 
