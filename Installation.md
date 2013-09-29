@@ -23,9 +23,12 @@ You will need to download and install [Node.js](http://nodejs.org/) if you want
 to use the scaffolding tool.
 
 ``` bash
-# Install any of these dependencies that you do not currently have.  Please
-# wait until the process exits.
-npm i -gq bower generator-bbb yo grunt-cli
+# First install Bower, the other dependencies may require it globally.
+npm i -gq bower
+
+# Install any of these other dependencies that you do not currently have.
+# Please wait until the process exits.
+npm i -gq generator-bbb yo grunt-cli
 ```
 
 To initialize a new project, simply run:
