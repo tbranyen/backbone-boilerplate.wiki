@@ -3,21 +3,7 @@ Before you can start using the Backbone Boilerplate you need to install it!
 There are many ways to install this project, and below are three documented
 ways to get you started.
 
-### Using Git (Preferred)
-
-This will download the latest boilerplate into your application directory
-and gets you started with the most recent commit.
-
-``` bash
-# Using Git, fetch only the latest commits.  You won't need the full history
-# for your project.
-git clone --depth 1 git@github.com:backbone-boilerplate/backbone-boilerplate.git
-
-# Move the repository to your own project name.
-mv backbone-boilerplate my-project
-```
-
-### Using the Yeoman generator (Experimental method)
+### Using the Yeoman generator
 
 You will need to download and install [Node.js](http://nodejs.org/) if you want
 to use the scaffolding tool.
@@ -42,6 +28,20 @@ which will customize the application scaffold.
 
 Once you complete the questions, the file structure will be built out into a
 folder named my-project.
+
+### Using Git
+
+This will download the latest boilerplate into your application directory
+and gets you started with the most recent commit.
+
+``` bash
+# Using Git, fetch only the latest commits.  You won't need the full history
+# for your project.
+git clone --depth 1 git@github.com:backbone-boilerplate/backbone-boilerplate.git
+
+# Move the repository to your own project name.
+mv backbone-boilerplate my-project
+```
 
 ### Downloading an archive
 
