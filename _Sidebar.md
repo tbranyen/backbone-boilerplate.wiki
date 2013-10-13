@@ -8,7 +8,7 @@
 **Configuration**
 
 * [[Overview|Configuration overview]]
-* [[Modules (RequireJS)]]
+* [[AMD Modules (RequireJS)]]
 * [[Build (Grunt)]]
 
 **How to structure**
