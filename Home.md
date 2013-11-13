@@ -30,9 +30,8 @@ around the documentation.
 ### How to structure ###
 
 * [[Overview|How to structure overview]]
-* [[AMD with RequireJS]]
-* [[Creating a module]]
-* [[Adding plugins and libraries]]
+* [[Create a module]]
+* [[Installing plugins]]
 
 ### Deployment options ###
 
