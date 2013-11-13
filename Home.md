@@ -24,8 +24,8 @@ around the documentation.
 ### Configuration ###
 
 * [[Overview|Configuration overview]]
-* [[AMD Modules (RequireJS)]]
-* [[Build (Grunt)]]
+* [[AMD modules (RequireJS)]]
+* [[Build process (Grunt)]]
 
 ### How to structure ###
 
