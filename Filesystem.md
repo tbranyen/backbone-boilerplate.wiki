@@ -6,8 +6,6 @@ will not have a server to run it through.
 do local AJAX requests, otherwise you should switch to using inline templates
 to avoid having to make an AJAX request*
 
-## Local Filesystem
-
 You will need to update the root property inside the `app` object which exists
 inside `app/app.js` and update the paths inside `index.html`.  Assuming your
 application is located at the path: `file:///Users/timbranyen/Sites/myapp/`,
