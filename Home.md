@@ -34,12 +34,6 @@ around the documentation.
 * [[Creating a module]]
 * [[Adding plugins and libraries]]
 
-### Build process ###
-
-* [[Overview|Build process overview]]
-* [[Workflow]]
-* [[Tasks]]
-
 ### Deployment options ###
 
 * [[Overview|Deployment options overview]]
