@@ -36,7 +36,6 @@ around the documentation.
 
 ### Deployment options ###
 
-* [[Overview|Deployment options overview]]
 * [[Filesystem]]
 * [[Apache]]
 * [[IIS]]
