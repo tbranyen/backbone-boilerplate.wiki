@@ -44,18 +44,12 @@ around the documentation.
 
 * [[Overview|Deployment options overview]]
 * [[Filesystem]]
-* [[Node.js (Express)]]
 * [[Apache]]
-* [[nginx]]
-* [[lighttpd]]
 * [[IIS]]
 
 ### Testing ###
 
 * [[Overview|Testing overview]]
-* [[QUnit]]
-* [[Mocha]]
-* [[Jasmine]]
 
 ### Miscellaneous ###
 
