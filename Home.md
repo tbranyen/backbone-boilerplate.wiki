@@ -61,5 +61,4 @@ around the documentation.
 
 * [[License]]
 * [[How to contribute]]
-* [[FAQ]]
 * [[Relative path setup notes]]
