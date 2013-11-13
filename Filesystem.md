@@ -6,32 +6,36 @@ will not have a server to run it through.
 do local AJAX requests, otherwise you should switch to using inline templates
 to avoid having to make an AJAX request*
 
-You will need to update the root property inside the `app` object which exists
-inside `app/app.js` and update the paths inside `index.html`.  Assuming your
-application is located at the path: `file:///Users/timbranyen/Sites/myapp/`,
-the configuration would look something like this:
+You will need to update the `root` property on the `app` object, disable `pushState`, and update the paths inside `index.html`.
+
+First set the app root to an empty string so that the application will reference the local directory.  This property exists in `app/app.js`.
 
 ``` javascript
-// Provide a global location to place configuration settings and module
-// creation.
-var app = {
-  // The root path to run the application through.
-  root: "file:///Users/timbranyen/Sites/myapp/"
-};
+// The root path to run the application through.
+app.root = "";
 ```
 
-After you have updated the root, update `index.html` to ensure it points to the
-correct paths.
+After you have updated the root, update `index.html` to make asset paths relative.
 
 ``` html
-<!-- Point the stylesheet to your CSS. -->
-<link rel="stylesheet" href="file:///Users/timbranyen/Sites/myapp/assets/css/index.css">
+<!-- Application styles. -->
+<!-- build:[href] styles.min.css -->
+<link rel="stylesheet" href="app/styles/index.css">
+<!-- /build -->
 
-<!-- Point the configuration file and RequireJS to your filesystem. -->
-<script data-main="file:///Users/timbranyen/Sites/myapp/app/config"
-  src="file:///Users/timbranyen/Sites/myapp/assets/js/libs/require.js"></script>
+<!-- Application source. -->
+<!-- build:[src] source.min.js -->
+<script data-main="app/main" src="vendor/bower/requirejs/require.js"></script>
+<!-- /build -->
 ```
 
-If you are interested in deploying your application where you do not have
-the privilege of using asynchronous or built templates, you can easily swap
-out the `fetch` method to pull from the `index.html` file.
+Lastly ensure that `pushState` is disabled, as this is not supported without a compatible server.  This option is located in `app/main.js`.
+
+``` javascript
+// Trigger the initial route and enable HTML5 History API support, set the
+// root folder to '/' by default.  Change in app.js.
+Backbone.history.start({
+  pushState: false,
+  root: app.root
+});
+```
