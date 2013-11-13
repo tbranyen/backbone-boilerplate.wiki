@@ -19,7 +19,6 @@ around the documentation.
 
 * [[Overview|Getting started overview]]
 * [[Installation]]
-* [[QuickStart]]
 * [[Running examples]]
 
 ### Configuration ###
