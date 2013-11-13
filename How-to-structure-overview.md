@@ -13,5 +13,5 @@ This method of coding has a lot of immediate benefits:
 Long term benefits are often:
 
 * A more readable and maintainable codebase.
-* A consistently optimizd release file size.
+* A consistently optimized release file size.
 * Encouraging files to serve a specific purpose instead of conflation.
