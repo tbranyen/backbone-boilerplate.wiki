@@ -1,10 +1,10 @@
-![Boilerplate](https://github.com/tbranyen/backbone-boilerplate/raw/assets/header.png)
+![Boilerplate](https://github.com/tbranyen/boilerplate/raw/assets/header.png)
 
 This boilerplate is the product of much research and frustration.  Existing
 boilerplates freely modify Backbone core, lack a build process, and are very
-prescriptive; Backbone Boilerplate changes that.
+prescriptive; Boilerplate changes that.
 
-The Backbone Boilerplate is a way of organizing a web application with some
+The Boilerplate is a way of organizing a web application with some
 opinionated defaults: such as Backbone, Lo-Dash (Underscore compatibility
 build), jQuery, RequireJS, Bower, Grunt, and the HTML5 Boilerplate styles.
 
