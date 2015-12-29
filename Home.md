@@ -43,6 +43,10 @@ around the documentation.
 
 * [[Overview|Testing overview]]
 
+### Backbone.js Boilerplate Course ###
+
+<a href="http://javascripttrainingcourses.com/JS/BackboneJS-Training" title="Backbone.js Course">Backbone.js Course</a>
+
 ### Miscellaneous ###
 
 * [[License]]
